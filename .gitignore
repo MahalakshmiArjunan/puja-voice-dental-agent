@@ -1,0 +1,66 @@
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Configuration files with sensitive data
+.env
+.env.local
+config.local.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Node modules (if using any Node.js tools)
+node_modules/
+package-lock.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts
+dist/
+build/
+
+# API Keys and Secrets
+**/secrets/
+**/*_secret*
+**/*_key*
+
+# Local test files
+tests/local/
+.test-results/
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Zip files
+*.zip
+*.rar
+*.7z
+
+# API URLs and credentials (keep these private!)
+webhook-urls.txt
+api-keys.txt
+credentials.json
+
+# User-specific files
+my-clinic-info.json
+personal-notes.md
